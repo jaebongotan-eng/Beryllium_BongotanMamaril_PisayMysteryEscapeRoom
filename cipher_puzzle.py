@@ -2,7 +2,7 @@ from escape_puzzle import EscapePuzzle
 
 class CipherPuzzle(EscapePuzzle):
     def __init__(self):
-        super().__init__("Cipher Terminal", "PYTHON")
+        super().__init__("Cipher Terminal", "PISAY")
 
     def display_puzzle(self):
         print("===== CIPHER TERMINAL =====")
